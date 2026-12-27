@@ -48,14 +48,6 @@ building    ModSeeker / Hidder
 exploring   new software ideas
 ```
 
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/contribution-snake-light.svg">
-  <img alt="Contribution snake moving across Rafin's GitHub activity graph" src="./assets/contribution-snake-light.svg" width="100%">
-</picture>
-
 ## Project Horizon
 
 <img alt="A small mascot finding and repairing bugs in a Python inference loop" src="./assets/horizon-code-repair.gif" width="100%">
